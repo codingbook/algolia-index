@@ -1,0 +1,21 @@
+{
+	"compilerOptions": {
+		"rootDir": "src",
+		"outDir": "dist",
+		"strict": true,
+		"target": "es6",
+		"module": "commonjs",
+		"esModuleInterop": true,
+		"moduleResolution": "node",
+		"resolveJsonModule": true,
+		"skipLibCheck": true,
+		"ignoreDeprecations": "6.0"
+	},
+	"exclude": [
+		"node_modules",
+		"dist",
+		"sample",
+		"*.md",
+		"*.json"
+	]
+}
